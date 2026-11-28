@@ -1368,7 +1368,7 @@ A24:         historical selected pose is native-interface relevant
 ```
 
 The new 09l--09o evidence therefore strengthens the site-specific
-interpretation of MOL00484 beyond the static A24 audit. Among the
+interpretation of MOL00484. Among the
 historical finalists subjected to these post-selection follow-ups,
 MOL00484 is the configuration with directly replicated dynamic support
 for persistence in the native EGF-interface region under the implemented
